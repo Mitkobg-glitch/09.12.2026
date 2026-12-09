@@ -10,7 +10,7 @@ images = ["https://store-images.s-microsoft.com/image/apps.17382.135107988857352
           "https://files.kick.com/images/subcategories/64/banner/responsives/cocqbp___banner_258_258.webp",
           "https://www.residentevil.com/switch2/assets/images/index/mv/re4_re.jpg",
          "https://m.media-amazon.com/images/I/51TucFenMAL._SY445_SX342_QL70_FMwebp_.jpg",
-         "https://www.imdb.com/title/tt4589218/mediaviewer/rm2586857473/?ref_=tt_ov_i",
+         "https://store-images.s-microsoft.com/image/apps.31634.14220428816844078.75ad8874-64ac-4c0b-b31f-92eb1bbb86b3.82603e34-f662-4174-836f-971e8b61e450?q=90&w=177&h=265",
          "https://i0.wp.com/mnn.mv/wp-content/uploads/2025/09/roblox.webp?w=1920&ssl=1"]
 for i in range(len(games)):
     st.subheader(games[i])
