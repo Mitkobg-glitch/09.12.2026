@@ -32,7 +32,7 @@ for i in range(len(games)):
             st.subheader(games[i])
             st.write("Жанр:", genres[i])
             st.image(images[i], width=250)
-            st.header("🎮 Моите любими игри")
+            
 
 
 
