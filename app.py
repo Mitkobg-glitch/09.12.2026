@@ -1,6 +1,20 @@
 import streamlit as st
 st.title("🎮 Моята колекция от игри")
 st.header("🎮 Моите любими игри")
+
+col1, col2 = st.columns(2)
+
+for i in range(len(games)):
+    if i % 2 == 0:
+        with col1:
+            st.subheader(games[i])
+            st.write("Жанр:", genres[i])
+            st.image(images[i], width=250)
+    else:
+        with col2:
+            st.subheader(games[i])
+            st.write("Жанр:", genres[i])
+            st.image(images[i], width=250)
 games = ["Minecraft" , "League Of Legends" , "Fortnite", "Valorant" , "Resident Evil"]
 genres = ["Adventures" , "Action" , "Action" , "Action" , "Horror"]
 images = ["https://store-images.s-microsoft.com/image/apps.17382.13510798885735219.9735d495-578c-4a4c-b892-3eb3a780b3a0.d3792486-cf98-40c0-a2c1-d6443f0e2b70?q=90&w=177&h=265", 
@@ -28,3 +42,4 @@ for i in range(len(games)):
             st.subheader(games[i])
             st.write("Жанр:", genres[i])
             st.image(images[i], width=250)
+          
