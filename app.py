@@ -31,17 +31,5 @@ for i in range(len(games)):
             st.image(images[i], width=250)
             st.header("🎮 Моите любими игри")
 
-col1, col2 = st.columns(2)
 
-for i in range(len(games)):
-    if i % 2 == 0:
-        with col1:
-            st.subheader(games[i])
-            st.write("Жанр:", genres[i])
-            st.image(images[i], width=250)
-    else:
-        with col2:
-            st.subheader(games[i])
-            st.write("Жанр:", genres[i])
-            st.image(images[i], width=250)
-          
+
